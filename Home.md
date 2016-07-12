@@ -15,6 +15,7 @@ Here are some suggested investigations, organised by course
 * Rainbows
 * Swimming pool caustics
 * Multiple scattering from Foldy--Lax
+* Whispering gallery modes (as at the Northern line platform at Kings Cross)
 
 ### Theories of Quantum Matter
 
