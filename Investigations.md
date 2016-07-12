@@ -3,11 +3,11 @@ Welcome to the Investigations wiki! Here's a list of investigations, organised b
 
 Here are some suggested investigations, organised by course
 
-=== Dynamics ===
+### Dynamics 
 
 * Buckling beams outside of the nonlinear regime. See [http://link.springer.com/article/10.1007/BF02429861]
 
-=== Waves and Oscillations ===
+### Waves and Oscillations 
 
 * Nonlinear oscillations of a pendulum
 * Ripples from a central source with gravity and capillary wave dispersion (minimal group velocity gives caustic)
@@ -16,19 +16,19 @@ Here are some suggested investigations, organised by course
 * Swimming pool caustics
 * Multiple scattering from Foldy--Lax
 
-=== Theories of Quantum Matter ===
+### Theories of Quantum Matter
 
 * Solution of the Bethe equations for the Lieb--Liniger model
 * Numerical renormalization group calculations in the Kondo problem
 * Vortex lattices from imaginary time GPE (see Ryan Barnett work)
 
-=== Advanced Quantum Physics ===
+### Advanced Quantum Physics
 
 * Self consistent field approach for multi-electron atoms
 * The Talbot effect for dispersive waves on periodic domains
 * Methods for time dependent dynamics. Split step and refinements. Finite element methods and stability.
  
-=== TP2 ===
+### TP2
 
 * Aharonov--Bohm scattering, and scattering of water waves on a vortex
 * Kicked rotor
