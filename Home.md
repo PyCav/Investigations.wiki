@@ -37,4 +37,6 @@ Here are some suggested investigations, organised by course
 * High orders of perturbation theory
 * Violations of adiabaticity. Particle production
 
-### Quantum mechanics
+### Mathematics
+
+* Composing Möbius transformations (see Indra's Pearls)
