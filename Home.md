@@ -17,6 +17,10 @@ Here are some suggested investigations, organised by course
 * Multiple scattering from Foldy--Lax
 * Whispering gallery modes (as at the Northern line platform at Kings Cross)
 
+### Electromagnetism
+
+Visualising field lines
+
 ### Theories of Quantum Matter
 
 * Solution of the Bethe equations for the Lieb--Liniger model
